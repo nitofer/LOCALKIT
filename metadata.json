@@ -1,0 +1,6 @@
+{
+  "name": "OSS Launchpad",
+  "description": "Planificador y generador de repositorios open source para calificar al programa Claude for Open Source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
